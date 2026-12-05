@@ -1,0 +1,19 @@
+{
+  "name": "utkarsh-delivery-skills",
+  "owner": {
+    "name": "Utkarsh Singh",
+    "url": "https://utkarsh-dev-one.vercel.app"
+  },
+  "metadata": {
+    "description": "Delivery skills for Claude Code by Utkarsh Singh."
+  },
+  "plugins": [
+    {
+      "name": "utkarsh-delivery",
+      "source": "./",
+      "description": "21 skills for specs, readiness, planning, Jira sync, test-first implementation, AC traceability, PR review and release readiness.",
+      "version": "1.0.0",
+      "license": "MIT"
+    }
+  ]
+}

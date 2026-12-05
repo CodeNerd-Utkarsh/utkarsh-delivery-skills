@@ -1,0 +1,13 @@
+{
+  "name": "utkarsh-delivery",
+  "version": "1.0.0",
+  "description": "21 Claude Code skills that take a story from a raw ticket to a reviewed, release-ready pull request, working with Jira, GitHub and Figma.",
+  "author": {
+    "name": "Utkarsh Singh",
+    "url": "https://utkarsh-dev-one.vercel.app"
+  },
+  "homepage": "https://utkarsh-dev-one.vercel.app/blogs/claude-code-delivery-skills-manual",
+  "repository": "https://github.com/CodeNerd-Utkarsh/utkarsh-delivery-skills",
+  "license": "MIT",
+  "keywords": ["delivery", "jira", "github", "figma", "specs", "planning", "testing", "code-review", "qa", "release"]
+}
